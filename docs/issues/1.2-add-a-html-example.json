@@ -1,0 +1,18 @@
+{
+  "rank": "1.2",
+  "title": "Add a html example",
+  "context": "Consumers need a complete worked example.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Extend examples/.",
+    "expected_outcome": "The example builds without external assets.",
+    "acceptance_criteria": [
+      "The example is self-contained",
+      "CI checks the example"
+    ]
+  },
+  "attempts": []
+}

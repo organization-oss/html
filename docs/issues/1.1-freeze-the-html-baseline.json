@@ -1,0 +1,18 @@
+{
+  "rank": "1.1",
+  "title": "Freeze the html baseline",
+  "context": "Define the stable html surface before consumers depend on it.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Review the files under src/.",
+    "expected_outcome": "The html package has a documented stable surface.",
+    "acceptance_criteria": [
+      "The baseline is documented",
+      "CI validates every file"
+    ]
+  },
+  "attempts": []
+}

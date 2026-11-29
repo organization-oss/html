@@ -1,0 +1,18 @@
+{
+  "rank": "2.1",
+  "title": "Document html usage",
+  "context": "One page should explain how a consumer pins and uses the package.",
+  "limits": {
+    "max_commits": 5,
+    "max_file_changes": 4
+  },
+  "spec": {
+    "summary": "Review docs/usage.md.",
+    "expected_outcome": "Usage is explicit.",
+    "acceptance_criteria": [
+      "Install or copy steps are documented",
+      "Version pinning is documented"
+    ]
+  },
+  "attempts": []
+}
