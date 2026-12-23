@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "html",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 2,
   "kind": "library",
   "visibility": "public",
